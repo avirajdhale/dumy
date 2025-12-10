@@ -102,5 +102,5 @@ puts "no, apple not in basket"
 if {"hello" eq "hello"} {
 puts "these two words are equal"
 } else {
-puts "these two words are not equal"
-}
+# puts "these two words are not equal"
+# }
